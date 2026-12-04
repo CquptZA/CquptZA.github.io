@@ -48,6 +48,7 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 
 # 📰 News
 
+- *2026.09* 🎉🎉 Two works accepted to *AAAI*!
 - *2026.09* 🎉🎉 One collaborative work accepted to *NeurIPS*!
 - *2026.07* 🎉🎉 One work accepted to *MM* 2026!
 - *2026.05* 🎉🎉 One work accepted to *ECML-PKDD* 2026!

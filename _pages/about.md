@@ -93,7 +93,10 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 <!-- 
 - **[C12]** **Ao Zhou**, Zhiwei Jiang‡, Haoru Chen, Yixiong Wang, Qing Gu.  *Beyond Independent UGC: A Sequential Framework for Robust Social Media Popularity Prediction.*  <span style="color:red">MM 2026</span> (<span style="color:blue">CCF-A</span>)
 -->
-  
+
+
+- **[C12]** *SAME: Stability-Aware Embedding Extraction in Mixture-of-Experts Language Models.* <span style="color:red">NeurIPS 2026</span> (<span style="color:blue">CCF-A</span>)
+- 
 - **[C11]** **Ao Zhou**, Zhiwei Jiang‡, Zifeng Cheng, Cong Wang, Shufan Yang, Haoru Chen, Qing Gu.  *Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning.*  <span style="color:red">MM 2026</span> (<span style="color:blue">CCF-A</span>)
 
 - **[C10]** Bin Liu, Jun Wu, Haoyu Peng, **Ao Zhou**‡ , Jin Wang, Qiaosong Chen, Grigorios Tsoumakas. *Addressing imbalance in multi-label data via label-specific distance-based oversampling.* <span style="color:red">ECML-PKDD 2026</span> (<span style="color:blue">CCF-B</span>)
@@ -174,7 +177,7 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 <span class='anchor' id='-xshy'></span>
 
 # 🏛️ Social
-
+- *2026.11*, MM 2026  巴西-里约热内卢 poster
 - *2026.07*, ICML 2026  韩国-首尔 poster
 - *2026.06*, CVPR 2026  美国-丹佛 poster
 - *2025.10*, MM 2025  爱尔兰-都柏林 oral

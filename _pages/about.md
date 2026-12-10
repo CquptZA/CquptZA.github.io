@@ -96,7 +96,7 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 
 
 - **[C12]** *SAME: Stability-Aware Embedding Extraction in Mixture-of-Experts Language Models.* <span style="color:red">NeurIPS 2026</span> (<span style="color:blue">CCF-A</span>)
-- 
+
 - **[C11]** **Ao Zhou**, Zhiwei Jiang‡, Zifeng Cheng, Cong Wang, Shufan Yang, Haoru Chen, Qing Gu.  *Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning.*  <span style="color:red">MM 2026</span> (<span style="color:blue">CCF-A</span>)
 
 - **[C10]** Bin Liu, Jun Wu, Haoyu Peng, **Ao Zhou**‡ , Jin Wang, Qiaosong Chen, Grigorios Tsoumakas. *Addressing imbalance in multi-label data via label-specific distance-based oversampling.* <span style="color:red">ECML-PKDD 2026</span> (<span style="color:blue">CCF-B</span>)

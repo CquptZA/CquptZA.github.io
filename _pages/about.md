@@ -188,14 +188,14 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 <span class='anchor' id='-sgr'></span>
 
 # 🧑‍🤝‍🧑 Co-author & colleague
-- Qiru Li (MS student NJU, Now Intern Tencent) ICML*1
+- Qiru Li (MS student NJU, Now Intern Tencent) ICML 1
 - Haiyu Wu (MS student NJU, Intern Tencent) TAAC ranked Top 50
-- Haoru Chen (ByteDance Tiktok) ICLR*1 MM*1
-- Zechen Sun (Tencent Hunyuan) ICLR*1 TACL*1
-- Shi Zhong  (Ubiquant) Kaggle gold medal
+- Haoru Chen (ByteDance Tiktok) ICLR 1 MM 1
+- Zechen Sun (Tencent Hunyuan) ICLR 1 TACL 1
+- Shi Zhong (Ubiquant) Kaggle gold medal
 - Yixiong Wang (AntGroup)
-- Kelin Liu (Tencent WXG) ECML*1
-- Mingsheng Tu (Tencent WXG) MM*1
+- Kelin Liu (Tencent WXG) ECML 1
+- Mingsheng Tu (Tencent WXG) MM 1
 - Zihao Han (MS student NJU, I am one of multiple teachers with Cong Wang & Zhiwei Jiang) 努力科研中
 
 <span class='anchor' id='-gzsx'></span>

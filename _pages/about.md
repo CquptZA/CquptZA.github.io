@@ -47,15 +47,15 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 <span class='anchor' id='-lwzl'></span>
 
 # 📰 News
-- *2026.12* 🎉🎉 One work accepted to *ICLR* 2027!
-- *2026.11* 🎉🎉 Two works accepted to *AAAI* 2027!
+- *2026.12* 🎉🎉 One work accepted to *ICLR* 2027! **Sole first author**
+- *2026.11* 🎉🎉 Two works accepted to *AAAI* 2027! **One as corresponding author**
 - *2026.09* 🎉🎉 One work accepted to *NeurIPS* 2026!
-- *2026.07* 🎉🎉 One work accepted to *MM* 2026!
-- *2026.05* 🎉🎉 One work accepted to *ECML-PKDD* 2026!
-- *2026.05* 🎉🎉 One work accepted to *ICML* 2026!
+- *2026.07* 🎉🎉 One work accepted to *MM* 2026! **Sole first author**
+- *2026.05* 🎉🎉 One work accepted to *ECML-PKDD* 2026! **Sole corresponding author**
+- *2026.05* 🎉🎉 One work accepted to *ICML* 2026! **Co-first author, ranked second**
 - *2026.04* 🎉🎉 Two works accepted to *ACL* 2026!
-- *2026.02* 🎉🎉 One work accepted to *CVPR* 2026!
-- *2026.01* 🎉🎉 One work accepted to *TACL*!
+- *2026.02* 🎉🎉 One work accepted to *CVPR* 2026! **Sole first author**
+- *2026.01* 🎉🎉 One work accepted to *TACL*! **Main contributor**
 
 # 📝 Pub
 

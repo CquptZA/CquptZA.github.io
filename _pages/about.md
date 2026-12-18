@@ -47,8 +47,8 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 <span class='anchor' id='-lwzl'></span>
 
 # 📰 News
-
-- *2026.09* 🎉🎉 Two works accepted to *AAAI* 2027!
+- *2026.12* 🎉🎉 One work accepted to *ICLR* 2027!
+- *2026.11* 🎉🎉 Two works accepted to *AAAI* 2027!
 - *2026.09* 🎉🎉 One work accepted to *NeurIPS* 2026!
 - *2026.07* 🎉🎉 One work accepted to *MM* 2026!
 - *2026.05* 🎉🎉 One work accepted to *ECML-PKDD* 2026!
@@ -94,7 +94,8 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 - **[C12]** **Ao Zhou**, Zhiwei Jiang‡, Haoru Chen, Yixiong Wang, Qing Gu.  *Beyond Independent UGC: A Sequential Framework for Robust Social Media Popularity Prediction.*  <span style="color:red">MM 2026</span> (<span style="color:blue">CCF-A</span>)
 -->
 
-
+- **[C13]** **Ao Zhou**, Zhiwei Jiang, Zechen Sun, Zifeng Cheng, Haoru Chen, Qing Gu. *From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval.* <span style="color:red">ICLR 2027</span> (<span style="color:blue">CCF-A</span>)
+- 
 - **[C12]** Shufan Yang, Zifeng Cheng‡, Zhiwei Jiang‡, Hao Wang, Miao Xue, Changhui Sun, Cong Wang, **Ao Zhou**, Qing Gu. *SAME: Stability-Aware Embedding Extraction in Mixture-of-Experts Language Models.* <span style="color:red">NeurIPS 2026</span> (<span style="color:blue">CCF-A</span>)
 
 - **[C11]** **Ao Zhou**, Zhiwei Jiang‡, Zifeng Cheng, Cong Wang, Shufan Yang, Haoru Chen, Qing Gu.  *Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning.*  <span style="color:red">MM 2026</span> (<span style="color:blue">CCF-A</span>)

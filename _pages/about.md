@@ -95,7 +95,7 @@ Additionally, my MBTI is ISFP. My favorite singer is [Jay Chou](https://www.inst
 -->
 
 - **[C13]** **Ao Zhou**, Zhiwei Jiang‡, Zechen Sun, Zifeng Cheng, Haoru Chen, Qing Gu. *From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval.* <span style="color:red">ICLR 2027</span> (<span style="color:blue">CCF-A</span>)
-- 
+
 - **[C12]** Shufan Yang, Zifeng Cheng‡, Zhiwei Jiang‡, Hao Wang, Miao Xue, Changhui Sun, Cong Wang, **Ao Zhou**, Qing Gu. *SAME: Stability-Aware Embedding Extraction in Mixture-of-Experts Language Models.* <span style="color:red">NeurIPS 2026</span> (<span style="color:blue">CCF-A</span>)
 
 - **[C11]** **Ao Zhou**, Zhiwei Jiang‡, Zifeng Cheng, Cong Wang, Shufan Yang, Haoru Chen, Qing Gu.  *Dynamic Distribution-Aware Uncertainty Tracking in Vision-Language Representation Learning.*  <span style="color:red">MM 2026</span> (<span style="color:blue">CCF-A</span>)
